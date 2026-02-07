@@ -36,7 +36,6 @@ public class Coleccion {
         List<Instrumento> getListaVyC = coleccion.stream().filter(instrumento -> instrumento.getConfiabilidad() && instrumento.getValidez()).toList();
         return getListaVyC;
     }
-    //consulta macabra para tarea: *Instrumentos de acuerdo a la condicion y si estan validados
     public List<Instrumento> getListaCondicionyValidez(Instrumento.Condicion condicion){
         List<Instrumento> getListaCyV = coleccion.stream().filter(instrumento -> instrumento.getCondicion()==condicion && instrumento.getValidez()).toList();
         return getListaCyV;
